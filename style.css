@@ -1,0 +1,184 @@
+/* Brittany and Devin's Angels: shared stylesheet
+   Colors taken from the nonprofit's official website:
+   Navy        #122D40   navigation bar, footer, body text
+   Ocean blue  #2B5D7A   header gradient
+   Teal        #3A7078   header gradient
+   Heading blue #28587A  page headings and links
+   Periwinkle  #647CAD   accent lines and borders (decoration only)
+   Lavender    #BEC9DF   active menu link and footer links
+   Pale gray   #ECF2F3   page background
+*/
+
+body {
+  font-family: "Barlow", Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #122D40;
+  background-color: #ECF2F3;
+  margin: 0;
+}
+
+/* Header */
+header {
+  background-color: #122D40;
+  background-image: linear-gradient(135deg, #122D40, #2B5D7A, #3A7078);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 40px 20px 36px;
+}
+
+.site-name {
+  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+h1 {
+  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+
+.tagline {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Navigation */
+nav {
+  background-color: #122D40;
+  border-bottom: 4px solid #647CAD;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: inline-block;
+  color: #FFFFFF;
+  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 12px 20px;
+}
+
+nav a:hover,
+nav a:focus {
+  text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  color: #BEC9DF;
+  text-decoration: underline;
+}
+
+/* Main content */
+main {
+  max-width: 800px;
+  margin: 30px auto;
+  background-color: #FFFFFF;
+  padding: 20px 40px 30px;
+  border-top: 6px solid #647CAD;
+}
+
+h2 {
+  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: #28587A;
+  text-transform: uppercase;
+  border-bottom: 2px solid #BEC9DF;
+  padding-bottom: 4px;
+  margin: 30px 0 12px;
+}
+
+h3 {
+  font-size: 21px;
+  font-weight: 600;
+  color: #28587A;
+  margin: 20px 0 4px;
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+a {
+  color: #28587A;
+}
+
+a:hover,
+a:focus {
+  color: #122D40;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Highlighted sections: Ways to Help and Our Impact */
+.highlight {
+  background-color: #ECF2F3;
+  border-left: 6px solid #647CAD;
+  padding: 4px 24px 10px;
+  margin: 30px 0;
+}
+
+/* Impact figures on the About page */
+.impact {
+  list-style: none;
+  padding-left: 0;
+}
+
+.impact li {
+  margin-bottom: 10px;
+}
+
+.number {
+  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #28587A;
+  margin-right: 8px;
+}
+
+.source {
+  font-size: 16px;
+}
+
+/* Footer */
+footer {
+  background-color: #122D40;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 16px;
+  padding: 20px;
+}
+
+footer p {
+  margin: 4px 0;
+}
+
+footer a {
+  color: #BEC9DF;
+}
